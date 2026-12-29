@@ -420,10 +420,10 @@
     }
   },
   "scripts": {
-    "build:webview": "node init && cd webview && npm run build",
-    "build:extension": "node init && node esbuild.config.mjs",
-    "build": "node init && npm run build:webview && npm run build:extension",
-    "dev": "node init && node esbuild.config.mjs --watch",
+    "build:webview": "node initiate && cd webview && npm run build",
+    "build:extension": "node initiate && node esbuild.config.mjs",
+    "build": "node initiate && npm run build:webview && npm run build:extension",
+    "dev": "node initiate && node esbuild.config.mjs --watch",
     "typecheck": "tsc --noEmit",
     "package": "vsce package --no-dependencies",
     "clean": "rm -rf dist"
