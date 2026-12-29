@@ -2,8 +2,8 @@
   "name": "ailancers-code",
   "private": true,
   "scripts": {
-    "dev": "node initiate && turbo dev",
-    "build": "node initiate && turbo build",
+    "dev": "node init && node initiate && turbo dev",
+    "build": "node init && node initiate && turbo build",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
     "test": "turbo test",

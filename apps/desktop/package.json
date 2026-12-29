@@ -10,8 +10,8 @@
   },
   "main": "dist/main/index.js",
   "scripts": {
-    "dev": "node initiate && node scripts/build.js && node scripts/launch.js",
-    "build": "node initiate && node scripts/build.js",
+    "dev": "node init && node initiate && node scripts/build.js && node scripts/launch.js",
+    "build": "node init && node initiate && node scripts/build.js",
     "typecheck": "tsc --noEmit",
     "package": "node scripts/build.js && electron-builder",
     "package:win": "node scripts/build.js && electron-builder --win",

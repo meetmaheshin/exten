@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev -p 3001",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start -p 3001",
+    "dev": "node init && node initiate && next dev -p 3001",
+    "build": "node init && node initiate && next build",
+    "start": "node init && node initiate && next start -p 3001",
     "typecheck": "tsc --noEmit",
     "lint": "next lint"
   },
