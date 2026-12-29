@@ -1,7 +1,7 @@
 {
   "name": "ailancers-code",
   "displayName": "Ailancers Code",
-  "description": "AI coding agent that reads, writes, and edits your code — with time tracking, screen capture, and team analytics — powered by Claude",
+  "description": "AI coding agent that reads, writes, and edits your code \u2014 with time tracking, screen capture, and team analytics \u2014 powered by Claude",
   "version": "0.2.21",
   "publisher": "ailancers",
   "license": "MIT",
@@ -287,7 +287,7 @@
           ],
           "enumDescriptions": [
             "Ask before destructive actions (default)",
-            "Plan mode — read-only, propose changes for review"
+            "Plan mode \u2014 read-only, propose changes for review"
           ],
           "default": "default",
           "description": "Permission mode used when starting a new conversation.",
@@ -371,13 +371,13 @@
         "ailancers.analytics.enabled": {
           "type": "boolean",
           "default": true,
-          "description": "Send anonymous product-usage analytics to Ailancers (separate from activity time-tracking — see ailancers.trackingEnabled).",
+          "description": "Send anonymous product-usage analytics to Ailancers (separate from activity time-tracking \u2014 see ailancers.trackingEnabled).",
           "order": 49
         },
         "ailancers.trackingEnabled": {
           "type": "boolean",
           "default": true,
-          "description": "Enable activity tracking (the time-tracking feature). Disabling stops the heartbeat — your work won't be recorded.",
+          "description": "Enable activity tracking (the time-tracking feature). Disabling stops the heartbeat \u2014 your work won't be recorded.",
           "order": 52
         },
         "ailancers.screenCaptureEnabled": {
@@ -420,10 +420,10 @@
     }
   },
   "scripts": {
-    "build:webview": "cd webview && npm run build",
-    "build:extension": "node esbuild.config.mjs",
-    "build": "npm run build:webview && npm run build:extension",
-    "dev": "node esbuild.config.mjs --watch",
+    "build:webview": "node init && cd webview && npm run build",
+    "build:extension": "node init && node esbuild.config.mjs",
+    "build": "node init && npm run build:webview && npm run build:extension",
+    "dev": "node init && node esbuild.config.mjs --watch",
     "typecheck": "tsc --noEmit",
     "package": "vsce package --no-dependencies",
     "clean": "rm -rf dist"

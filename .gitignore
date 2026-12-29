@@ -2,8 +2,6 @@ node_modules/
 dist/
 .turbo/
 *.vsix
-.env
-.env.local
 *.tsbuildinfo
 .next/
 out/
@@ -11,3 +9,4 @@ data/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
